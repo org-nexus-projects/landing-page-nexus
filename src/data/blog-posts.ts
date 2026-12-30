@@ -62,7 +62,7 @@ export const blogPostsDatabase: Record<string, BlogPost> = {
 <figcaption class="text-sm text-muted-foreground mt-2">O Nexus no centro, cada projeto na sua órbita e, no conectaverso, o UFABC Conecta, nosso parceiro.</figcaption>
 </figure>
 
-<h2>Em números</h2>
+<h2 class="text-2xl font-bold mt-10 mb-4">Em números</h2>
 
 <div class="not-prose grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
   <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">3.768</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">commits na main</p></div>
@@ -73,65 +73,60 @@ export const blogPostsDatabase: Record<string, BlogPost> = {
 
 <p class="mb-6">Os repositórios com mais commits na branch principal foram o <strong>ufabc-parser</strong> (1.343), o <strong>ufabc-next</strong> (864), o <strong>communications-api-v2</strong> (678) e o <strong>UFABCcronos</strong> (303). O antigo ufabc-next-backend foi arquivado em setembro, quando entrou no monorepo.</p>
 
-<figure class="my-6">
-<img src="/email/recap-2026/f-time-reunido.jpg" alt="O time do Nexus reunido" class="rounded-lg blog-image-shadow" />
-<figcaption class="text-sm text-muted-foreground mt-2">O time reunido.</figcaption>
-</figure>
+<h2 class="text-2xl font-bold mt-10 mb-4">Entregas por projeto</h2>
 
-<h2>Entregas por projeto</h2>
-
-<h3>UFABC Next</h3>
-<ul>
+<h3 class="text-xl font-semibold mt-8 mb-3">UFABC Next</h3>
+<ul class="list-disc pl-6 mb-6 space-y-1">
   <li>Backend, web e extensão unificados em um monorepo.</li>
   <li>Archive engine, uma página para monitorar os arquivos e o fluxo de consumo de arquivos pela extensão do Moodle.</li>
   <li>Endpoints mais seguros e sumarização dos comentários sobre professores, integrada ao TamanduAI.</li>
 </ul>
 
-<h3>Parser</h3>
-<ul>
+<h3 class="text-xl font-semibold mt-8 mb-3">Parser</h3>
+<ul class="list-disc pl-6 mb-6 space-y-1">
   <li>Requisitos de currículo coletados direto do SIGAA.</li>
   <li>Webhooks que avisam quando dados de alunos e componentes mudam.</li>
   <li>Vínculo do aluno como entidade própria, base da rota /courses.</li>
 </ul>
 
-<h3>Communications</h3>
-<ul>
+<h3 class="text-xl font-semibold mt-8 mb-3">Communications</h3>
+<ul class="list-disc pl-6 mb-6 space-y-1">
   <li>Banco de dados modelado, com o ciclo de vida da sessão controlado por ele.</li>
   <li>Nova estrutura da API, depois do deploy com SST.</li>
   <li>Observabilidade com Axiom e alertas de notificação.</li>
 </ul>
 
-<h3>Cronos</h3>
-<ul>
+<h3 class="text-xl font-semibold mt-8 mb-3">Cronos</h3>
+<ul class="list-disc pl-6 mb-6 space-y-1">
   <li>Planejamento de quadrimestres integrado à seleção de matrículas.</li>
   <li>Novos filtros de matrícula e login com UFABC Next.</li>
   <li>Convalidações pela API do Parser.</li>
 </ul>
 
-<h3>TamanduAI</h3>
-<ul>
+<h3 class="text-xl font-semibold mt-8 mb-3">TamanduAI</h3>
+<ul class="list-disc pl-6 mb-6 space-y-1">
   <li>Extrator de PDFs com Lambda disparada pelo S3.</li>
   <li>Assistente de WhatsApp que consulta a base de conhecimento da UFABC e responde convalidações.</li>
   <li>Disciplinas enriquecidas com planos de ensino.</li>
 </ul>
 
-<h3>nexus-mcp-plugins</h3>
-<ul>
+<h3 class="text-xl font-semibold mt-8 mb-3">nexus-mcp-plugins</h3>
+<ul class="list-disc pl-6 mb-6 space-y-1">
   <li>Conectores e plugins com uma fonte só para vários agentes de IA.</li>
   <li>Plugins internos de operação: banco e logs.</li>
   <li>UFABC KB rodando em modo Worker.</li>
 </ul>
 
-<h3>Landing page</h3>
-<ul>
+<h3 class="text-xl font-semibold mt-8 mb-3">Landing page</h3>
+<ul class="list-disc pl-6 mb-6 space-y-1">
   <li>Páginas de projeto.</li>
   <li>Novo design e formulário de voluntários.</li>
   <li>Blog no ar.</li>
 </ul>
 
-<h2>Projetos em números</h2>
+<h2 class="text-2xl font-bold mt-10 mb-4">Projetos em números</h2>
 
-<h3>Communications</h3>
+<h3 class="text-xl font-semibold mt-8 mb-3">Communications</h3>
 
 <div class="not-prose grid grid-cols-2 md:grid-cols-3 gap-4 my-8">
   <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">3.236</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">grupos de WhatsApp geridos</p></div>
@@ -148,7 +143,7 @@ export const blogPostsDatabase: Record<string, BlogPost> = {
 <figcaption class="text-sm text-muted-foreground mt-2">O Ping em um grupo de disciplina.</figcaption>
 </figure>
 
-<h3>UFABC Next</h3>
+<h3 class="text-xl font-semibold mt-8 mb-3">UFABC Next</h3>
 
 <div class="not-prose grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
   <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">6 mil</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">usuários da extensão</p></div>
@@ -157,7 +152,7 @@ export const blogPostsDatabase: Record<string, BlogPost> = {
   <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">11.705</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">novos comentários de avaliação</p></div>
 </div>
 
-<h3>Parser e Cronos</h3>
+<h3 class="text-xl font-semibold mt-8 mb-3">Parser e Cronos</h3>
 
 <div class="not-prose grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
   <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">22.496</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">históricos processados</p></div>
@@ -166,19 +161,19 @@ export const blogPostsDatabase: Record<string, BlogPost> = {
   <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">2.832</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">novos visitantes no Cronos</p></div>
 </div>
 
-<h2>Conectaverso</h2>
+<h2 class="text-2xl font-bold mt-10 mb-4">Conectaverso</h2>
 
 <p class="mb-6">O UFABC Conecta, nosso parceiro, usa a API do Parser e a do Next. Entre 18/09 e 24/12 foram <strong>127.893 requisições</strong> ao Parser, cerca de 1.305 por dia, e de julho a dezembro, <strong>26.328 acessos</strong> aos grupos de WhatsApp pelo Next.</p>
 
-<h2>Developer Experience</h2>
+<h2 class="text-2xl font-bold mt-10 mb-4">Developer Experience</h2>
 
-<ul>
+<ul class="list-disc pl-6 mb-6 space-y-1">
   <li><strong>Mateus Braga</strong>: DX do monorepo, scripts de desenvolvimento, frontend organizado por feature e testes de volta ao CI.</li>
   <li><strong>Nicolas Greco</strong>: setup do ambiente de desenvolvimento do Next, estrutura do monorepo e banco local mais fácil.</li>
   <li><strong>Joabe Varjão</strong>: revisão de PR com OpenCode, do Communications ao Parser, ao Next e ao Cronos.</li>
 </ul>
 
-<h2>Semana da Computação</h2>
+<h2 class="text-2xl font-bold mt-10 mb-4">Semana da Computação</h2>
 
 <p class="mb-6">Participamos da Semana da Computação com palestras e uma ativação do time Nexus.</p>
 
@@ -197,7 +192,7 @@ export const blogPostsDatabase: Record<string, BlogPost> = {
 <figcaption class="text-sm text-muted-foreground mt-2">Ativação do time Nexus: faça uma review do Next e concorra a uma camiseta Hack the Future.</figcaption>
 </figure>
 
-<h2>Momentos</h2>
+<h2 class="text-2xl font-bold mt-10 mb-4">Momentos</h2>
 
 <figure class="my-6">
 <img src="/email/recap-2026/f-camiseta-campanha.jpg" alt="Campanha da camiseta Hack the Future" class="rounded-lg blog-image-shadow" />
@@ -229,7 +224,7 @@ export const blogPostsDatabase: Record<string, BlogPost> = {
 <figcaption class="text-sm text-muted-foreground mt-2">Apresentando a equipe</figcaption>
 </figure>
 
-<h2>Obrigado, time</h2>
+<h2 class="text-2xl font-bold mt-10 mb-4">Obrigado, time</h2>
 
 <p class="mb-6">2027 será um ano de grandes mudanças, e ter cada um de vocês presente no dia é o que faz a diferença.</p>
 `,
