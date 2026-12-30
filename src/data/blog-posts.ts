@@ -30,6 +30,211 @@ export interface BlogPost {
 }
 
 export const blogPostsDatabase: Record<string, BlogPost> = {
+  "recap-2026-nosso-ano-de-amadurecimento": {
+    id: "2",
+    title: "Nosso ano de amadurecimento: o recap 2026 do Nexus",
+    excerpt:
+      "3.768 commits, 857 PRs e sete frentes de trabalho. O resumo de tudo o que construímos, aspiramos e dedicamos como time em 2026.",
+    image: "/email/recap-2026/f-time-reunido.jpg",
+    authors: [
+      {
+        name: "Gabriel Monteiro",
+        avatar: "/members/active/gabriel.jpeg",
+        role: "Fundador & CEO",
+        social: {
+          linkedin: "https://www.linkedin.com/in/gabriel-monteiro-rocha7/",
+          github: "https://github.com/brMonteiro-G",
+        },
+        campus: "UFABC Santo André",
+        curso: "Ciência da Computação",
+      },
+    ],
+    date: "30 de Dezembro, 2026",
+    readTime: "6 min de leitura",
+    categories: ["community", "updates"],
+    slug: "recap-2026-nosso-ano-de-amadurecimento",
+    tags: ["recap", "2026", "comunidade", "UFABC Next", "Communications"],
+    content: `
+<p class="mb-6">Quanta coisa cabe em um ano? Em 2026 o Nexus fez <strong>3.768 commits</strong> na branch principal, abriu <strong>857 PRs</strong> e mergeou <strong>697</strong>. Este é o resumo de tudo o que construímos, aspiramos e dedicamos como time, projeto por projeto.</p>
+
+<figure class="my-6">
+<img src="/email/recap-2026/fig-orbita.gif" alt="O logo do Nexus no centro e os projetos girando ao redor" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">O Nexus no centro, cada projeto na sua órbita e, no conectaverso, o UFABC Conecta, nosso parceiro.</figcaption>
+</figure>
+
+<h2>Em números</h2>
+
+<div class="not-prose grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">3.768</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">commits na main</p></div>
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">857</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">PRs criados</p></div>
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">697</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">PRs mergeados</p></div>
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">16</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">repositórios ativos</p></div>
+</div>
+
+<p class="mb-6">Os repositórios com mais commits na branch principal foram o <strong>ufabc-parser</strong> (1.343), o <strong>ufabc-next</strong> (864), o <strong>communications-api-v2</strong> (678) e o <strong>UFABCcronos</strong> (303). O antigo ufabc-next-backend foi arquivado em setembro, quando entrou no monorepo.</p>
+
+<figure class="my-6">
+<img src="/email/recap-2026/f-time-reunido.jpg" alt="O time do Nexus reunido" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">O time reunido.</figcaption>
+</figure>
+
+<h2>Entregas por projeto</h2>
+
+<h3>UFABC Next</h3>
+<ul>
+  <li>Backend, web e extensão unificados em um monorepo.</li>
+  <li>Archive engine, uma página para monitorar os arquivos e o fluxo de consumo de arquivos pela extensão do Moodle.</li>
+  <li>Endpoints mais seguros e sumarização dos comentários sobre professores, integrada ao TamanduAI.</li>
+</ul>
+
+<h3>Parser</h3>
+<ul>
+  <li>Requisitos de currículo coletados direto do SIGAA.</li>
+  <li>Webhooks que avisam quando dados de alunos e componentes mudam.</li>
+  <li>Vínculo do aluno como entidade própria, base da rota /courses.</li>
+</ul>
+
+<h3>Communications</h3>
+<ul>
+  <li>Banco de dados modelado, com o ciclo de vida da sessão controlado por ele.</li>
+  <li>Nova estrutura da API, depois do deploy com SST.</li>
+  <li>Observabilidade com Axiom e alertas de notificação.</li>
+</ul>
+
+<h3>Cronos</h3>
+<ul>
+  <li>Planejamento de quadrimestres integrado à seleção de matrículas.</li>
+  <li>Novos filtros de matrícula e login com UFABC Next.</li>
+  <li>Convalidações pela API do Parser.</li>
+</ul>
+
+<h3>TamanduAI</h3>
+<ul>
+  <li>Extrator de PDFs com Lambda disparada pelo S3.</li>
+  <li>Assistente de WhatsApp que consulta a base de conhecimento da UFABC e responde convalidações.</li>
+  <li>Disciplinas enriquecidas com planos de ensino.</li>
+</ul>
+
+<h3>nexus-mcp-plugins</h3>
+<ul>
+  <li>Conectores e plugins com uma fonte só para vários agentes de IA.</li>
+  <li>Plugins internos de operação: banco e logs.</li>
+  <li>UFABC KB rodando em modo Worker.</li>
+</ul>
+
+<h3>Landing page</h3>
+<ul>
+  <li>Páginas de projeto.</li>
+  <li>Novo design e formulário de voluntários.</li>
+  <li>Blog no ar.</li>
+</ul>
+
+<h2>Projetos em números</h2>
+
+<h3>Communications</h3>
+
+<div class="not-prose grid grid-cols-2 md:grid-cols-3 gap-4 my-8">
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">3.236</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">grupos de WhatsApp geridos</p></div>
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">9.950</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">participantes únicos</p></div>
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">20.193</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">mensagens processadas</p></div>
+</div>
+
+<p class="mb-6">Os temas que mais aparecem nas perguntas dos alunos são disciplinas, curso e grade, matrícula e chutes, professores e a rotina no campus. Perto do fim do ano, a matrícula de 2027.1 dominou as conversas: montar a grade, o medo de ser cortado da turma e a ordem das disciplinas.</p>
+
+<p class="mb-6">O projeto também ganhou um mascote: o <strong>Ping</strong>, um agente que responde dúvidas direto no WhatsApp, para que os alunos tirem as principais dúvidas que surgem durante a universidade.</p>
+
+<figure class="my-6">
+<img src="/email/recap-2026/ping-whatsapp.png" alt="Print do WhatsApp: um aluno pergunta ao Ping quando será a prova e ele responde com as datas" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">O Ping em um grupo de disciplina.</figcaption>
+</figure>
+
+<h3>UFABC Next</h3>
+
+<div class="not-prose grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">6 mil</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">usuários da extensão</p></div>
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">5.519</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">alunos sincronizaram pela extensão</p></div>
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">2.143</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">novos usuários</p></div>
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">11.705</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">novos comentários de avaliação</p></div>
+</div>
+
+<h3>Parser e Cronos</h3>
+
+<div class="not-prose grid grid-cols-2 md:grid-cols-4 gap-4 my-8">
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">22.496</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">históricos processados</p></div>
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">14.870</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">estudantes registrados no Parser</p></div>
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">2.243</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">logins com o UFABC Next no Cronos</p></div>
+  <div class="rounded-xl border bg-muted/40 p-4"><p class="text-3xl font-bold text-primary !mb-1">2.832</p><p class="text-xs uppercase tracking-wide text-muted-foreground !mb-0">novos visitantes no Cronos</p></div>
+</div>
+
+<h2>Conectaverso</h2>
+
+<p class="mb-6">O UFABC Conecta, nosso parceiro, usa a API do Parser e a do Next. Entre 18/09 e 24/12 foram <strong>127.893 requisições</strong> ao Parser, cerca de 1.305 por dia, e de julho a dezembro, <strong>26.328 acessos</strong> aos grupos de WhatsApp pelo Next.</p>
+
+<h2>Developer Experience</h2>
+
+<ul>
+  <li><strong>Mateus Braga</strong>: DX do monorepo, scripts de desenvolvimento, frontend organizado por feature e testes de volta ao CI.</li>
+  <li><strong>Nicolas Greco</strong>: setup do ambiente de desenvolvimento do Next, estrutura do monorepo e banco local mais fácil.</li>
+  <li><strong>Joabe Varjão</strong>: revisão de PR com OpenCode, do Communications ao Parser, ao Next e ao Cronos.</li>
+</ul>
+
+<h2>Semana da Computação</h2>
+
+<p class="mb-6">Participamos da Semana da Computação com palestras e uma ativação do time Nexus.</p>
+
+<figure class="my-6">
+<img src="/email/recap-2026/palestra.gif" alt="Palestra na Semana da Computação" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">Palestra na Semana da Computação.</figcaption>
+</figure>
+
+<figure class="my-6">
+<img src="/email/recap-2026/palestra-brian.gif" alt="Brian Andreossi na palestra Os 7 pecados capitais da minha carreira" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">“Os 7 pecados capitais da minha carreira”, com Brian Andreossi.</figcaption>
+</figure>
+
+<figure class="my-6">
+<img src="/email/recap-2026/ativacao-nexus.jpg" alt="Time Nexus reunido no estande" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">Ativação do time Nexus: faça uma review do Next e concorra a uma camiseta Hack the Future.</figcaption>
+</figure>
+
+<h2>Momentos</h2>
+
+<figure class="my-6">
+<img src="/email/recap-2026/f-camiseta-campanha.jpg" alt="Campanha da camiseta Hack the Future" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">Campanha da camiseta Hack the Future</figcaption>
+</figure>
+
+<figure class="my-6">
+<img src="/email/recap-2026/f-aws-summit.jpg" alt="AWS Summit São Paulo" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">AWS Summit São Paulo</figcaption>
+</figure>
+
+<figure class="my-6">
+<img src="/email/recap-2026/f-churrasco.jpg" alt="Churrasco de confraternização Nexus" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">Churrasco de confraternização Nexus</figcaption>
+</figure>
+
+<figure class="my-6">
+<img src="/email/recap-2026/f-cubo-itau.jpg" alt="Visita ao Cubo Itaú" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">Visita ao Cubo Itaú</figcaption>
+</figure>
+
+<figure class="my-6">
+<img src="/email/recap-2026/f-estande.jpg" alt="Estande do Nexus" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">Estande do Nexus</figcaption>
+</figure>
+
+<figure class="my-6">
+<img src="/email/recap-2026/f-apresentando-equipe.jpg" alt="Apresentando a equipe" class="rounded-lg blog-image-shadow" />
+<figcaption class="text-sm text-muted-foreground mt-2">Apresentando a equipe</figcaption>
+</figure>
+
+<h2>Obrigado, time</h2>
+
+<p class="mb-6">2027 será um ano de grandes mudanças, e ter cada um de vocês presente no dia é o que faz a diferença.</p>
+`,
+    visible: true,
+  },
   "my-server-is-down-what-do-i-do": {
     id: "0",
     title: "Mayday, o next caiu! E agora?",
